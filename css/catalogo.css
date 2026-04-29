@@ -1,0 +1,136 @@
+.catalog-section {
+  padding: var(--space-xxl) 0 0;
+}
+
+.section-heading {
+  max-width: 720px;
+  margin-bottom: var(--space-xl);
+}
+
+.section-heading h2 {
+  margin: var(--space-xs) 0;
+  color: var(--color-primary);
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.1;
+}
+
+.section-heading p:not(.eyebrow) {
+  color: var(--color-muted);
+}
+
+.catalogo-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-lg);
+}
+
+.produto-item {
+  display: flex;
+  flex: 1 1 300px;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: 0 10px 28px rgba(38, 51, 47, 0.08);
+  flex-direction: column;
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.produto-item:hover,
+.produto-item:focus-within {
+  border-color: rgba(184, 92, 56, 0.35);
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-6px);
+}
+
+.produto-link {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  background: var(--color-surface-soft);
+}
+
+.produto-link img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 420ms ease, filter 420ms ease;
+}
+
+.produto-item:hover img,
+.produto-item:focus-within img {
+  filter: saturate(1.04);
+  transform: scale(1.06);
+}
+
+.product-badge {
+  position: absolute;
+  top: var(--space-md);
+  left: var(--space-md);
+  z-index: 1;
+  border-radius: 999px;
+  padding: 0.35rem 0.7rem;
+  color: var(--color-primary);
+  background: rgba(255, 255, 255, 0.9);
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+.product-card-content {
+  display: flex;
+  flex: 1;
+  padding: var(--space-md);
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.product-type {
+  color: var(--color-muted);
+  font-size: 0.88rem;
+}
+
+.produto-item h3 {
+  margin-top: 0.15rem;
+  color: var(--color-primary);
+  font-size: 1.25rem;
+}
+
+.price {
+  margin: var(--space-sm) 0 var(--space-md);
+  color: var(--color-accent);
+  font-size: 1.18rem;
+  font-weight: 800;
+}
+
+.botao-comprar {
+  display: inline-flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: auto;
+  border-radius: var(--radius-sm);
+  padding: 0.85rem 1rem;
+  color: var(--color-surface);
+  background: var(--color-primary);
+  font-weight: 800;
+  text-decoration: none;
+  transition: background-color var(--transition), transform var(--transition);
+}
+
+.botao-comprar:hover,
+.botao-comprar:focus-visible {
+  background: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 680px) {
+  .catalogo-container {
+    gap: var(--space-md);
+  }
+
+  .produto-item {
+    flex-basis: 100%;
+  }
+}

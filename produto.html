@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pagina de detalhes do Vestido Luna com layout responsivo e interacoes em CSS.">
+  <title>Boutique Luna | Vestido Luna</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="logo" href="index.html" aria-label="Boutique Luna - pagina inicial">
+        <span class="logo-mark">BL</span>
+        <span>Boutique Luna</span>
+      </a>
+
+      <nav class="menu" aria-label="Navegacao principal">
+        <a href="index.html">Catalogo</a>
+        <a class="active" href="produto.html">Produto</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container product-page">
+    <a class="back-link" href="index.html">Voltar ao catalogo</a>
+
+    <section class="detalhe-produto" aria-labelledby="titulo-produto">
+      <div class="product-image-wrapper">
+        <img class="imagem-produto" src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1000&q=80" alt="Vestido Luna em editorial de moda">
+      </div>
+
+      <div class="product-info">
+        <p class="eyebrow">Nova colecao</p>
+        <h1 id="titulo-produto">Vestido Luna</h1>
+        <p class="product-description">
+          Vestido midi com caimento leve, tecido macio e acabamento delicado. A peca foi
+          pensada para transitar entre encontros casuais, eventos durante o dia e producoes
+          mais elegantes com poucos acessorios.
+        </p>
+
+        <div class="product-meta" aria-label="Caracteristicas do produto">
+          <span>Tecido leve</span>
+          <span>Modelagem midi</span>
+          <span>Troca em 7 dias</span>
+        </div>
+
+        <p class="product-price">R$ 189,90</p>
+        <p class="installments">ou 3x de R$ 63,30 sem juros</p>
+
+        <div class="size-selector" aria-label="Selecao de tamanho">
+          <p>Tamanho</p>
+          <div class="size-options">
+            <button type="button">P</button>
+            <button type="button" class="selected">M</button>
+            <button type="button">G</button>
+            <button type="button">GG</button>
+          </div>
+        </div>
+
+        <div class="action-buttons">
+          <button class="botao-acao" type="button">Adicionar ao carrinho</button>
+          <button class="botao-secundario" type="button">Favoritar</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato" class="site-footer">
+    <div class="container footer-content">
+      <p><strong>Boutique Luna</strong> - Projeto academico ficticio</p>
+      <p>Pagina criada com foco em animacoes, transicoes e Media Queries.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catalogo responsivo da Boutique Luna, loja ficticia de moda feminina criada para estudo de HTML e CSS.">
+  <title>Boutique Luna | Catalogo</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="logo" href="index.html" aria-label="Boutique Luna - pagina inicial">
+        <span class="logo-mark">BL</span>
+        <span>Boutique Luna</span>
+      </a>
+
+      <nav class="menu" aria-label="Navegacao principal">
+        <a class="active" href="index.html">Catalogo</a>
+        <a href="produto.html">Produto</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Colecao Primavera 2026</p>
+          <h1>Moda leve para uma rotina elegante.</h1>
+          <p>
+            Pecas versateis, acabamento delicado e uma experiencia de compra simples para
+            clientes que valorizam estilo sem complicacao.
+          </p>
+          <a class="hero-action" href="#catalogo">Ver catalogo</a>
+        </div>
+
+        <div class="hero-media" aria-label="Modelo usando look da Boutique Luna">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=900&q=80" alt="Modelo com look elegante em tons claros">
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-band" aria-label="Diferenciais da loja">
+      <div class="container trust-list">
+        <p><strong>Frete gratis</strong> acima de R$ 299</p>
+        <p><strong>Troca facil</strong> em ate 7 dias</p>
+        <p><strong>Atendimento</strong> personalizado</p>
+      </div>
+    </section>
+
+    <section id="catalogo" class="container catalog-section">
+      <div class="section-heading">
+        <p class="eyebrow">Vitrine responsiva</p>
+        <h2>Catalogo de produtos</h2>
+        <p>
+          Cards organizados com Flexbox para se adaptarem em telas grandes, tablets e celulares.
+        </p>
+      </div>
+
+      <div class="catalogo-container">
+        <article class="produto-item">
+          <a class="produto-link" href="produto.html" aria-label="Ver detalhes do Vestido Luna">
+            <span class="product-badge">Novo</span>
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80" alt="Vestido Luna em editorial de moda">
+          </a>
+          <div class="product-card-content">
+            <p class="product-type">Vestido midi</p>
+            <h3>Vestido Luna</h3>
+            <p class="price">R$ 189,90</p>
+            <a class="botao-comprar" href="produto.html">Comprar</a>
+          </div>
+        </article>
+
+        <article class="produto-item">
+          <a class="produto-link" href="produto.html" aria-label="Ver detalhes do Blazer Aurora">
+            <span class="product-badge">Essencial</span>
+            <img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=800&q=80" alt="Blazer feminino em cabide">
+          </a>
+          <div class="product-card-content">
+            <p class="product-type">Alfaiataria</p>
+            <h3>Blazer Aurora</h3>
+            <p class="price">R$ 249,90</p>
+            <a class="botao-comprar" href="produto.html">Comprar</a>
+          </div>
+        </article>
+
+        <article class="produto-item">
+          <a class="produto-link" href="produto.html" aria-label="Ver detalhes da Bolsa Serena">
+            <span class="product-badge">Mais vista</span>
+            <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80" alt="Bolsa feminina estruturada">
+          </a>
+          <div class="product-card-content">
+            <p class="product-type">Acessorio</p>
+            <h3>Bolsa Serena</h3>
+            <p class="price">R$ 159,90</p>
+            <a class="botao-comprar" href="produto.html">Comprar</a>
+          </div>
+        </article>
+
+        <article class="produto-item">
+          <a class="produto-link" href="produto.html" aria-label="Ver detalhes da Camisa Classic">
+            <span class="product-badge">Conforto</span>
+            <img src="https://images.unsplash.com/photo-1554412933-514a83d2f3c8?auto=format&fit=crop&w=800&q=80" alt="Camisa feminina clara em composicao minimalista">
+          </a>
+          <div class="product-card-content">
+            <p class="product-type">Camisa</p>
+            <h3>Camisa Classic</h3>
+            <p class="price">R$ 119,90</p>
+            <a class="botao-comprar" href="produto.html">Comprar</a>
+          </div>
+        </article>
+
+        <article class="produto-item">
+          <a class="produto-link" href="produto.html" aria-label="Ver detalhes da Saia Bella">
+            <span class="product-badge">Leve</span>
+            <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80" alt="Look feminino com saia clara">
+          </a>
+          <div class="product-card-content">
+            <p class="product-type">Saia</p>
+            <h3>Saia Bella</h3>
+            <p class="price">R$ 139,90</p>
+            <a class="botao-comprar" href="produto.html">Comprar</a>
+          </div>
+        </article>
+
+        <article class="produto-item">
+          <a class="produto-link" href="produto.html" aria-label="Ver detalhes do Conjunto Flora">
+            <span class="product-badge">Premium</span>
+            <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80" alt="Conjunto feminino elegante">
+          </a>
+          <div class="product-card-content">
+            <p class="product-type">Conjunto</p>
+            <h3>Conjunto Flora</h3>
+            <p class="price">R$ 299,90</p>
+            <a class="botao-comprar" href="produto.html">Comprar</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato" class="site-footer">
+    <div class="container footer-content">
+      <p><strong>Boutique Luna</strong> - Projeto academico ficticio</p>
+      <p>Desenvolvido para praticar Flexbox, responsividade, tema CSS e interacoes visuais.</p>
+    </div>
+  </footer>
+</body>
+</html>
